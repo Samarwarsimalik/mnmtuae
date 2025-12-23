@@ -1,0 +1,2035 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MNMT UAE – Polished Homepage</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+  <style>
+    .top-offers-clean {
+      padding: 70px 40px;
+      background: #f8f9fb;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .section-head h2 {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .section-head a {
+      font-size: 14px;
+      color: #faba67;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .offers-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .offer-card-clean {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+      transition: transform .3s ease;
+    }
+
+    .offer-card-clean:hover {
+      transform: translateY(-6px);
+    }
+
+    .offer-card-clean img {
+      width: 100%;
+      /* height: 200px; */
+      object-fit: cover;
+    }
+
+    .offer-text {
+      padding: 16px;
+    }
+
+    .offer-text span {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .offer-text h4 {
+      font-size: 17px;
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    @media (max-width: 768px) {
+      .offers-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .app-feature {
+      padding: 80px 20px;
+      background: #f8f9fb;
+      display: flex;
+      justify-content: center;
+    }
+
+    .app-feature-card {
+      max-width: 850px;
+      width: 100%;
+      margin-top: -330px;
+      background: #111;
+      border-radius: 26px;
+      padding: 60px 50px;
+      text-align: center;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, .35);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* soft glow */
+    .app-feature-card::before {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle, #faba67 0%, transparent 70%);
+      top: -120px;
+      right: -120px;
+      opacity: .25;
+    }
+
+    .app-badge {
+      display: inline-block;
+      background: rgba(250, 186, 103, .15);
+      color: #faba67;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .app-feature-card h2 {
+      font-size: 42px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .app-feature-card p {
+      font-size: 16px;
+      color: #cfcfcf;
+      line-height: 1.6;
+    }
+
+    .store-buttons {
+      margin-top: 35px;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .brandsection {
+      padding-bottom: 360px !important;
+    }
+
+    .store-buttons img {
+      max-width: 160px;
+      transition: transform .3s ease;
+    }
+
+    .store-buttons img:hover {
+      transform: scale(1.08);
+    }
+
+    @media (max-width: 768px) {
+      .app-feature-card {
+        padding: 45px 25px;
+      }
+
+      .app-feature-card h2 {
+        font-size: 30px;
+      }
+
+      .store-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    :root {
+      --dark: #111;
+      --accent: #FABA67;
+      --light: #f5f6f8;
+      --border: #e5e7eb;
+      --text: #6b7280;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+.main-menu a{
+  text-decoration: none;
+}
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--dark);
+      background: #fff;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Header */
+    .nav img {
+      height: 50px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 1440px;
+      margin: auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    .search {
+      flex: 1;
+      display: flex;
+      border: 1px solid var(--border);
+      border-radius: 40px;
+      overflow: hidden;
+    }
+
+    .search input {
+      flex: 1;
+      border: 0;
+      padding: 12px 18px;
+      outline: none;
+    }
+
+    .search button {
+      background: var(--accent);
+      border: 0;
+      padding: 0 22px;
+      cursor: pointer;
+      color: var(--dark);
+      font-size: 16px;
+    }
+
+    .icons i {
+      margin-left: 16px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    /* Hero Slider */
+    .hero {
+      height: 80vh;
+    }
+
+    .hero .swiper-slide {
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(0, 0, 0, .6), rgba(0, 0, 0, .1));
+    }
+ #swiper-wrapper-9c55375716e310442 {
+    padding-block: 20px !important;
+    background: green !important;
+}
+div#swiper-wrapper-5f8d412a5415ce65 {
+    color: green;
+}
+
+    .hero-content {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      max-width: 1200px;
+      width: 100%;
+      padding: 0 20px;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      user-select: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--dark);
+    }
+
+    .btn-primary:hover {
+      background: #dca652;
+    }
+
+    .btn-outline {
+      border: 2px solid #fff;
+      color: #fff;
+      margin-left: 10px;
+    }
+
+    .btn-outline:hover {
+      background: #fff;
+      color: var(--dark);
+    }
+
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      /* max-width: 1200px; */
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 40px;
+    }
+
+    /* Category Slider */
+    .category-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, .06);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .category-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* Products */
+    .product-card {
+      border: 1px solid var(--border);
+      /* border-radius: 16px; */
+      overflow: hidden;
+      /* transition: box-shadow 0.3s ease; */
+      background: #fff;
+    }
+
+    .product-card:hover {
+      /* box-shadow: 0 15px 30px rgba(0, 0, 0, .08); */
+    }
+
+    .product-info {
+      padding: 18px;
+    }
+
+    .price {
+      font-weight: 700;
+      margin: 10px 0;
+    }
+
+    .product-card button {
+      width: 100%;
+      padding: 12px;
+      /* border-radius: 30px; */
+      border: 0;
+      background: var(--accent);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      user-select: none;
+    }
+
+    .product-card button:hover {
+      background: #dca652;
+    }
+
+    /* Brands */
+    .brand-slide img {
+      filter: grayscale(1);
+      opacity: .7;
+      transition: filter 0.3s ease, opacity 0.3s ease;
+      max-height: 80px;
+      margin: auto;
+    }
+
+    .brand-slide img:hover {
+      filter: none;
+      opacity: 1;
+    }
+
+    /* Trust */
+    .trust {
+      background: var(--light);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .trust i {
+      font-size: 30px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      border: 1px solid;
+      padding: 15px;
+      border-radius: 50%;
+    }
+
+    footer {
+      background: #ffffff;
+      color: #333;
+      padding: 30px;
+      margin-top: 30px;
+      /* border-top: 4px solid #e6a84f; */
+      font-size: 0.95rem;
+    }
+
+    .footer-container {
+      max-width: 1400px;
+      margin: auto;
+    }
+
+    /* ===== Grid ===== */
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+      gap: 25px;
+    }
+
+    /* ===== Logo & Titles ===== */
+    .footer-logo {
+      font-size: 24px;
+      font-weight: 600;
+      /* background: linear-gradient(90deg, #e6a84f, #ffd27d); */
+      background-color: #000;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+
+    .footer-title {
+      color: #000000;
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      position: relative;
+    }
+
+    .footer-title::after {
+      content: "";
+      width: 40px;
+      height: 3px;
+      /* background: black; */
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+    }
+
+    /* ===== Links ===== */
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer a {
+      color: #000;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+      transition: 0.3s;
+    }
+
+    footer a:hover {
+      color: #e6a84f;
+      transform: translateX(6px);
+    }
+
+    /* ===== Contact ===== */
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .contact-item i {
+      width: 25px;
+      color: #e6a84f;
+    }
+
+    /* ===== Payments + Newsletter ===== */
+    .footer-bottom-top {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 35px;
+    gap: 25px;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+    .newsletter-form {
+      display: flex;
+      gap: 10px;
+    }
+
+    .newsletter-input {
+      padding: 10px 12px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      color: #fff;
+      border-radius: 6px;
+    }
+
+    .newsletter-btn {
+      background: #e6a84f;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* ===== Bottom Bar ===== */
+    .bottom-bar {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid #30363d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .social-icons a {
+      width: 40px;
+      height: 40px;
+      background: #161b22;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 8px;
+      color: #c9d1d9;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background: #e6a84f;
+      color: #000;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 992px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .newsletter-form {
+        flex-direction: column;
+      }
+    }
+
+
+    /* Swiper navigation buttons */
+    .swiper-button-next,
+    .swiper-button-prev {
+      color: var(--accent);
+      top: 50%;
+      width: 40px;
+      height: 40px;
+      margin-top: -20px;
+      background: rgba(250, 186, 103, 0.8);
+      border-radius: 50%;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      transition: background 0.3s;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    .swiper-button-next:hover,
+    .swiper-button-prev:hover {
+      background: var(--accent);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      section {
+        padding: 60px 15px;
+      }
+    }
+
+    .deal-day {
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #f9fafb, #fff);
+    }
+
+    .deal-card {
+      max-width: 1200px;
+      margin: auto;
+      background: #fff;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, .08);
+    }
+
+    .deal-image {
+      position: relative;
+      background: #f4f4f4;
+    }
+
+    .deal-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .deal-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: #faba67;
+      color: #111;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .deal-content {
+      padding: 50px;
+    }
+
+    .deal-content h3 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .deal-desc {
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+
+    .deal-price {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #9ca3af;
+    }
+
+    .new-price {
+      font-size: 28px;
+      font-weight: 800;
+      color: #111;
+    }
+
+    .off {
+      background: #111;
+      color: #fff;
+      padding: 5px 10px;
+      font-size: 13px;
+      border-radius: 4px;
+    }
+
+    .deal-timer {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .deal-timer div {
+      background: #f3f4f6;
+      border-radius: 10px;
+      padding: 10px 14px;
+      text-align: center;
+      min-width: 70px;
+    }
+
+    .deal-timer strong {
+      font-size: 20px;
+      display: block;
+    }
+
+    .deal-timer span {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    .deal-btn {
+      display: inline-block;
+      background: #faba67;
+      color: #111;
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: all .3s ease;
+    }
+
+    .deal-btn:hover {
+      background: #111;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .deal-card {
+        grid-template-columns: 1fr;
+      }
+
+      .deal-content {
+        padding: 30px;
+      }
+    }
+
+    .reviews {
+      padding: 80px 20px;
+      background: #f9fafb;
+    }
+
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .reviews-header h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .reviews-header p {
+      color: #6b7280;
+    }
+
+    .reviews-grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .review-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, .08);
+      transition: transform .3s ease, box-shadow .3s ease;
+      position: relative;
+    }
+
+    .review-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, .12);
+    }
+
+    .stars {
+      color: #faba67;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .review-text {
+      font-size: 15px;
+      color: #374151;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .review-user strong {
+      display: block;
+      font-size: 14px;
+    }
+
+    .review-user span {
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    .verified {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      font-size: 12px;
+      color: #10b981;
+      font-weight: 600;
+    }
+
+    .newsletter {
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #fff7ec, #fff);
+    }
+
+    .newsletter-box {
+      max-width: 1200px;
+      margin: auto;
+      background: #111;
+      color: #fff;
+      border-radius: 18px;
+      padding: 50px 40px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .25);
+    }
+
+    .newsletter-text h3 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .newsletter-text p {
+      font-size: 16px;
+      color: #d1d5db;
+      margin-bottom: 12px;
+    }
+
+    .newsletter-text span {
+      font-size: 13px;
+      color: #9ca3af;
+    }
+
+    .newsletter-form {
+      display: flex;
+      background: #fff;
+      border-radius: 50px;
+      overflow: hidden;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      border: 0;
+      padding: 16px 20px;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .newsletter-form button {
+      background: #faba67;
+      border: 0;
+      padding: 0 35px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .3s ease;
+    }
+
+    .newsletter-form button:hover {
+      background: #e0a94f;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .newsletter-box {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .newsletter-form {
+        flex-direction: column;
+        border-radius: 14px;
+      }
+
+      .newsletter-form input {
+        border-bottom: 1px solid #eee;
+      }
+
+      .newsletter-form button {
+        border-radius: 0 0 14px 14px;
+        padding: 14px;
+      }
+    }
+
+    .main-menu {
+      background:#F5F6F8;
+    }
+
+    .menu {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+      padding: 0 56px;
+      margin: 0;
+    }
+
+    .menu-item>a {
+    color: #000000;
+    font-weight: 400;
+    padding: 14px 0;
+    font-size: 14px;
+    display: block;
+}
+
+    .menu-item>a:hover {
+      color: #faba67;
+    }
+
+    /* Mega Menu */
+    .mega-menu {
+      position: absolute;
+      left: 0;
+      top: 100%;
+      width: 100%;
+      background: #fff;
+      padding: 40px 60px;
+      display: none;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, .15);
+      z-index: 99;
+    }
+
+    .mega:hover .mega-menu {
+      display: block;
+    }
+
+    .mega-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 40px;
+    }
+
+    .mega-col h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #111;
+    }
+
+    .mega-col ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .mega-col ul li a {
+      font-size: 14px;
+      color: #555;
+      padding: 6px 0;
+      display: block;
+    }
+
+    .mega-col ul li a:hover {
+      color: #faba67;
+      padding-left: 6px;
+    }
+    .top-bar{
+      padding: 10px 45px;
+  background:var(--dark);
+  color:#fff;
+  font-size:13px;
+}
+.top-bar a{
+  color:#ffffff;
+  text-decoration: none;
+  margin-left:16px;
+}
+.top-bar a:hover{color:var(--accent);}
+.search-bar{
+  flex:1;
+  margin:0 40px;
+  display:flex;
+  border:2px solid var(--border);
+  border-radius:40px;
+  overflow:hidden;
+}
+.search-bar select{
+  border:none;
+  padding:0 14px;
+  background:#f8fafc;
+}
+.search-bar input{
+  flex:1;
+  border:none;
+  padding:12px 16px;
+}
+.search-bar button{
+  background:var(--accent);
+  border:none;
+  padding:0 20px;
+  cursor:pointer;
+}
+@media (max-width: 480px) {
+  .nav {
+    flex-direction: column;
+    /* align-items: flex-start; Optional, align items left on mobile */
+  }
+  .nav img {
+    height: 41px;
+}
+    #menu-btn {
+      position: fixed;
+      top: 22px;
+      display: block !important;
+      left: 15px;
+      z-index: 2000;
+      font-size: 28px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      color: black;
+    }
+  .search-bar {
+    display: none !important;
+}
+.top-bar {
+    display: none;
+}
+.icons {
+    display: none;
+}
+  .menu {
+    display: none;
+    gap: 30px;
+    list-style: none;
+    padding: 0 56px;
+    margin: 0;
+}
+}
+.swiper-button-next::after, 
+.swiper-button-prev::after {
+    font-size: 15px !important;
+    color: #000;
+    font-weight: 600;
+}
+ .overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      background: rgba(0,0,0,0.5);
+      transition: opacity 0.3s ease;
+      z-index: 1500;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    nav.mobile-menu-panel {
+      position: fixed;
+      top: 0; left: -280px;
+      width: 280px;
+      height: 100vh;
+      background: #faba67;
+      box-shadow: 2px 0 12px rgba(0,0,0,0.25);
+      transition: left 0.3s ease;
+      z-index: 1600;
+      padding-top: 56px;
+      overflow-y: auto;
+    }
+    nav.mobile-menu-panel.open {
+      left: 0;
+    }
+    nav.mobile-menu-panel ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    nav.mobile-menu-panel ul li {
+      border-bottom: 1px solid #eee;
+    }
+    nav.mobile-menu-panel ul li a {
+      display: block;
+      padding: 16px 24px;
+      color: #333;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav.mobile-menu-panel ul li a:hover,
+    nav.mobile-menu-panel ul li a:focus {
+      background: #faba67;
+      color: white;
+      outline: none;
+    }
+    /* Style for the menu button */
+    #menu-btn {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+    <!-- Menu toggle button -->
+  <button id="menu-btn" aria-label="Toggle menu">
+    <i class="fa fa-bars"></i>
+  </button>
+
+  <!-- Mobile Menu Panel -->
+  <nav class="mobile-menu-panel" id="mobile-menu-panel" aria-label="Mobile navigation" aria-hidden="true">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Offers</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay" tabindex="-1" aria-hidden="true"></div>
+   <div class="top-bar">
+    <div class="container1" style="display: flex; justify-content: space-between;">
+      
+      <div class="right">
+        <a href="/orders/tracking">Track Order</a>
+        <a href="/wishlist">Wishlist</a>
+        <a href="/login">Login</a>
+      </div>
+      <div class="left">
+      +971 50 481 8586 <strong>Support 24/7</strong>
+      </div>
+    </div>
+  </div>
+  <header>
+    <div class="nav">
+      <div class="logo">
+        <img src="http://www.mnmtuae.com/storage/general/logomnm.png" alt="MNMT - Trading LLC" />
+      </div>
+      <!-- <div class="search">
+        <input type="text" placeholder="Search products..." />
+        <button><i class="fa fa-search"></i></button>
+      </div> -->
+      <form class="search-bar" action="/products">
+        <select>
+          <option>All Categories</option>
+          <option value="computer-accessories">COMPUTER & ACCESSORIES</option>
+<option value="desktops">&nbsp;&nbsp;Desktops</option>
+<option value="web-cam">&nbsp;&nbsp;Web Cam</option>
+<option value="keyboard">&nbsp;&nbsp;Keyboard</option>
+<option value="graphics-cards">&nbsp;&nbsp;Graphics Cards</option>
+<option value="mouse">&nbsp;&nbsp;Mouse</option>
+<option value="memory">&nbsp;&nbsp;Memory</option>
+<option value="laptops">&nbsp;&nbsp;Laptops</option>
+
+<option value="access-control-time-attendance">ACCESS CONTROL & TIME ATTENDANCE</option>
+<option value="face-recognition">&nbsp;&nbsp;face recognition</option>
+
+<option value="mobiles-gadgets">MOBILES & GADGETS</option>
+<option value="iphone">&nbsp;&nbsp;iPhone</option>
+<option value="iphone-11-series">&nbsp;&nbsp;&nbsp;&nbsp;iPhone 11 Series</option>
+<option value="iphone-12-series">&nbsp;&nbsp;&nbsp;&nbsp;iPhone 12 Series</option>
+<option value="iphone-13-series">&nbsp;&nbsp;&nbsp;&nbsp;iPhone 13 Series</option>
+<option value="iphone-14-series">&nbsp;&nbsp;&nbsp;&nbsp;iPhone 14 Series</option>
+<option value="iphone-15-series">&nbsp;&nbsp;&nbsp;&nbsp;iPhone 15 Series</option>
+<option value="iphone-16-series">&nbsp;&nbsp;&nbsp;&nbsp;iPhone 16 Series</option>
+
+<option value="android">&nbsp;&nbsp;Android</option>
+<option value="samsung">&nbsp;&nbsp;&nbsp;&nbsp;Samsung</option>
+
+<option value="tablets">&nbsp;&nbsp;Tablets</option>
+<option value="huawei">&nbsp;&nbsp;&nbsp;&nbsp;Huawei</option>
+
+<option value="electronics">ELECTRONICS</option>
+<option value="audio">&nbsp;&nbsp;Audio</option>
+<option value="television">&nbsp;&nbsp;Television</option>
+<option value="watches">&nbsp;&nbsp;Watches</option>
+
+<option value="network-accessories">NETWORK & ACCESSORIES</option>
+<option value="racks-cabinets">&nbsp;&nbsp;Racks & Cabinets</option>
+<option value="cables">&nbsp;&nbsp;Cables</option>
+<option value="switches">&nbsp;&nbsp;Switches</option>
+<option value="routers">&nbsp;&nbsp;Routers</option>
+
+        </select>
+        <input type="text" placeholder="Search for products...">
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+
+      <div class="icons">
+        <i class="fa fa-user"></i>
+        <i class="fa fa-heart"></i>
+        <i class="fa fa-shopping-cart"></i>
+      </div>
+    </div>
+    <nav class="main-menu">
+      <ul class="menu">
+
+        <li class="menu-item mega">
+          <a href="#"><i class="fa fa-bars"></i>
+Shop by Category</a>
+
+          <div class="mega-menu">
+            <div class="mega-grid">
+
+              <div class="mega-col">
+                <h4>Computer & Accessories</h4>
+                <ul>
+                  <li><a href="#">Desktops</a></li>
+                  <li><a href="#">Web Cam</a></li>
+                  <li><a href="#">Keyboard</a></li>
+                  <li><a href="#">Graphics Cards</a></li>
+                  <li><a href="#">Mouse</a></li>
+                  <li><a href="#">Memory</a></li>
+                  <li><a href="#">Laptops</a></li>
+
+                </ul>
+              </div>
+
+              <div class="mega-col">
+                <h4>ACCESS CONTROL & TIME ATTENDANCE</h4>
+                <ul>
+                  <li><a href="#">face recognition</a></li>
+
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Mobiles & Gadgets</h4>
+                <ul>
+                  <li><a href="#"><b>iPhone</b></a>
+                    <ul>
+                      <li><a href="#">iPhone 11 Series</a></li>
+                      <li><a href="#">iPhone 12 Series</a></li>
+                      <li><a href="#">iPhone 13 Series</a></li>
+                      <li><a href="#">iPhone 14 Series</a></li>
+                      <li><a href="#">iPhone 15 Series</a></li>
+                      <li><a href="#">iPhone 16 Series</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#"><b>Android</b></a>
+                    <ul>
+                      <li><a href="#">Samsung</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#"><b>Tablets</b></a>
+                    <ul>
+                      <li><a href="#">Huawei</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mega-col">
+                <h4>Electronics</h4>
+                <ul>
+                  <li><a href="#">Audio</a></li>
+                  <li><a href="#">Television</a></li>
+                  <li><a href="#">Watches</a></li>
+                </ul>
+              </div>
+
+              <div class="mega-col">
+                <h4>Network & Accessories</h4>
+                <ul>
+                  <li><a href="#">Racks & Cabinets</a></li>
+                  <li><a href="#">Cables</a></li>
+                  <li><a href="#">Switches</a></li>
+                  <li><a href="#">Routers</a></li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </li>
+
+        <li class="menu-item"><a href="#">Special Prices</a></li>
+        <li class="menu-item"><a href="#">All Products</a></li>
+        <li class="menu-item"><a href="#">About Us</a></li>
+        <li class="menu-item"><a href="#">Terms Of Use</a></li>
+        <li class="menu-item"><a href="#">Terms and Conditions</a></li>
+
+        <li class="menu-item"><a href="#">FAQs</a></li>
+        <li class="menu-item"><a href="#">Contact</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+
+
+  <!-- Hero Slider -->
+  <div class="swiper hero">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide" style="background-image:url('https://images.pexels.com/photos/18105/pexels-photo.jpg')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Electronics & Technology Solutions</h1>
+          <p>General Trading & Technologies Company – UAE</p>
+          <a href="#" class="btn btn-primary">Shop Products</a>
+          <a href="#" class="btn btn-outline">Contact Sales</a>
+        </div>
+      </div>
+      
+      <div class="swiper-slide"
+        style="background-image:url('https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Corporate & Bulk Orders</h1>
+          <p>Trusted brands • Secure delivery</p>
+          <a href="#" class="btn btn-primary">View Catalog</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Trust -->
+  <section class="trust">
+    <div class="trust-item">
+      <i class="fa-solid fa-truck-fast"></i>
+      <h4>Free Shipping</h4>
+      <p>For all orders over AED 200</p>
+    </div>
+    <div class="trust-item">
+      <i class="fa-solid fa-rotate-left"></i>
+      <h4>1 & 1 Returns</h4>
+      <p>Cancellation after 1 day</p>
+    </div>
+    <div class="trust-item">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h4>100% Secure Payment</h4>
+      <p>Guaranteed secure payments</p>
+    </div>
+    <div class="trust-item">
+      <i class="fa-solid fa-headset"></i>
+      <h4>24/7 Dedicated Support</h4>
+      <p>Anywhere & anytime</p>
+    </div>
+    <div class="trust-item">
+      <i class="fa-solid fa-tags"></i>
+      <h4>Daily Offers</h4>
+      <p>Discounts up to 70% OFF</p>
+    </div>
+  </section>
+
+  <!-- deal of the day -->
+  <section class="deal-day">
+    <div class="container">
+
+      <div class="deal-card">
+        <!-- Left -->
+        <div class="deal-image">
+          <span class="deal-badge">🔥 DEAL OF THE DAY</span>
+          <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Deal Product">
+        </div>
+
+        <!-- Right -->
+        <div class="deal-content">
+          <h3>Business Laptop – Limited Time Offer</h3>
+          <p class="deal-desc">
+            High-performance laptop perfect for office & business use.
+          </p>
+
+          <div class="deal-timer">
+            <div><strong id="dd-hours">00</strong><span>Hours</span></div>
+            <div><strong id="dd-minutes">00</strong><span>Min</span></div>
+            <div><strong id="dd-seconds">00</strong><span>Sec</span></div>
+          </div>
+
+
+
+          <a href="#" class="deal-btn">Grab This Deal</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section>
+    <div class="container">
+      <h2 style="text-align: left;">Featured Products</h2>
+      <div class="swiper product-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Add more products here as needed -->
+        </div>
+        <div class="nbtn">
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- Categories -->
+  <section>
+    <div class="container">
+      <h2 style="text-align: left;">Shop by Category</h2>
+      <div class="swiper category-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="category-card">
+              <!-- Replace below src with your image path or URL -->
+              <img src="https://www.shutterstock.com/image-illustration/collection-18-diverse-icons-representing-260nw-2676935379.jpg" alt="Computer & Accessories" />
+              COMPUTER & ACCESSORIES
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="category-card">
+              <img
+                src="https://www.shutterstock.com/image-vector/attendance-machine-icon-set-fingerprint-600nw-2528700159.jpg"
+                alt="Access Control & Time Attendance" />
+              ACCESS CONTROL & TIME ATTENDANCE
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="category-card">
+              <img
+                src="https://static.vecteezy.com/system/resources/thumbnails/071/961/274/small/personal-electronic-devices-and-gadgets-icon-set-black-symbols-of-modern-technology-vector.jpg"
+                alt="Mobiles & Gadgets" />
+              Mobiles & gadgets
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="category-card">
+              <img
+                src="https://www.shutterstock.com/image-vector/modern-electronics-icon-pack-vector-260nw-2688524995.jpg"
+                alt="Electronics" />
+              Electronics
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="category-card">
+              <img
+                src="https://www.shutterstock.com/image-vector/router-flat-icon-illustration-isolated-260nw-2699139401.jpg"
+                alt="Network & Accessories" />
+              Network & Accessories
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="category-card">
+              <img
+                src="https://media.istockphoto.com/id/2187644656/vector/collection-of-different-home-goods-flea-market-garage-sale-stickers-icons-elements.jpg?s=612x612&w=0&k=20&c=fhUJY4rUjurFRRUilAukOiGOz6ZVbkhn7IQdhVAFdJc="
+                alt="Used & Refurbished Items" />
+              Used & Refurbished Items
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+  <!-- Products -->
+  <section>
+    <div class="container">
+      <h2 style="text-align: left;">Essential Products</h2>
+      <div class="swiper product-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/7974/pexels-photo.jpg" alt="Business Laptop" />
+              <div class="product-info">
+                <h4>Business Laptop</h4>
+                <div class="price">AED 2,499</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg" alt="Office Desktop" />
+              <div class="product-info">
+                <h4>Office Desktop</h4>
+                <div class="price">AED 1,899</div>
+                <button>Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Add more products here as needed -->
+        </div>
+        <div class="nbtn">
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  <section class="top-offers-clean">
+    <div class="container-xxxl">
+
+      <div class="section-head">
+        <h2>Top Offers</h2>
+        <a href="#">View All <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="offers-grid">
+        <article class="offer-card-clean">
+          <img src="http://www.mnmtuae.com/storage/blogs/0-office-essentials-3fold-banner-02.webp">
+          <div class="offer-text">
+            <span>May 27, 2024</span>
+            <h4>Ultimate Deals On Computing</h4>
+          </div>
+        </article>
+
+        <article class="offer-card-clean">
+          <img src="http://www.mnmtuae.com/storage/blogs/0-iphone-top-picks-3fold-banner-01.webp">
+          <div class="offer-text">
+            <span>May 27, 2024</span>
+            <h4>Top Deals On Mobiles</h4>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+  <!-- reviews  -->
+  <section class="reviews">
+    <div class="container">
+
+      <div class="reviews-header">
+        <h2>What Our Customers Say</h2>
+        <p>Trusted by businesses & individuals across UAE</p>
+      </div>
+
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            Excellent service and fast delivery. Products are genuine and well packed.
+          </p>
+          <div class="review-user">
+            <strong>Ahmed R.</strong>
+            <span>Dubai</span>
+          </div>
+          <span class="verified">✔ Verified Purchase</span>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            Best prices for office laptops. Support team was very helpful.
+          </p>
+          <div class="review-user">
+            <strong>Sara K.</strong>
+            <span>Abu Dhabi</span>
+          </div>
+          <span class="verified">✔ Verified Purchase</span>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★☆</div>
+          <p class="review-text">
+            Smooth ordering experience. Would recommend for bulk purchases.
+          </p>
+          <div class="review-user">
+            <strong>Mohammed A.</strong>
+            <span>Sharjah</span>
+          </div>
+          <span class="verified">✔ Verified Purchase</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section class="brandsection">
+    <div class="container">
+      <div class="swiper brand-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide brand-slide"><img
+              src="https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg" alt="HP Logo" /></div>
+          <div class="swiper-slide brand-slide"><img
+              src="https://upload.wikimedia.org/wikipedia/commons/1/18/Dell_logo_2016.svg" alt="Dell Logo" /></div>
+
+          <div class="swiper-slide brand-slide">
+            <img src="https://cdn.freebiesupply.com/logos/thumbs/2x/apple-logo.png" alt="Apple">
+          </div>
+          <div class="swiper-slide brand-slide">
+            <img
+              src="https://images.samsung.com/is/image/samsung/assets/us/about-us/brand/logo/mo/360_197_1.png?$720_N_PNG$"
+              alt="Samsung">
+
+          </div>
+          <div class="swiper-slide brand-slide">
+            <img src="https://cdn.freebiesupply.com/images/thumbs/2x/lenovo-logo.png" alt="Lenovo">
+
+          </div>
+          <div class="swiper-slide brand-slide">
+            <img src="https://logos-world.net/wp-content/uploads/2020/07/Asus-Logo.png" alt="ASUS">
+
+
+          </div>
+          <div class="swiper-slide brand-slide">
+            <img src="https://cdn.freebiesupply.com/logos/thumbs/2x/microsoft-logo.png" alt="Microsoft">
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="app-feature">
+    <div class="app-feature-card">
+
+      <span class="app-badge">MNMT UAE APP</span>
+
+      <h2>Shop Faster.<br>Smarter.<br>Anywhere.</h2>
+
+      <p>
+        Get exclusive offers & faster checkout.<br>
+        Available on iOS & Android devices.
+      </p>
+
+      <div class="store-buttons">
+        <a href="#">
+          <img src="http://www.mnmtuae.com/storage/general/app-ios-1.png" alt="iOS App">
+        </a>
+        <a href="#">
+          <img src="http://www.mnmtuae.com/storage/general/app-android-1.png" alt="Android App">
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <!-- newsletter -->
+  <section class="newsletter">
+    <div class="newsletter-box">
+
+      <div class="newsletter-text">
+        <h3>Stay Updated with MNMT UAE</h3>
+        <p>
+          Get exclusive deals, new arrivals & special offers directly in your inbox.
+        </p>
+        <span>🔒 We respect your privacy. No spam.</span>
+      </div>
+
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-containers">
+
+      <div class="footer-grid">
+
+        <!-- Company -->
+        <div>
+          <div class="footer-logo">MNMT – Your Online Store</div>
+          <p style="padding-bottom: 10px;">MNMT is a General Trading & Technologies Company</p>
+
+          <div class="contact-item"><i class="fas fa-phone"></i> <strong>Hotline 24/7: </strong> +971 50 481 8586</div>
+          <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Dubai / Abu Dhabi, UAE</div>
+          <div class="contact-item"><i class="fas fa-envelope"></i> support@mnmtuae.com</div>
+          <div class="contact-item"><i class="fas fa-clock"></i> Mon - Sat: 08:00 - 05:00</div>
+        </div>
+
+        <div>
+          <h5 class="footer-title">Useful Links</h5>
+          <ul>
+            <li><a href="#">Terms Of Use</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="footer-title">Help Center</h5>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Affiliate</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="footer-title">Business</h5>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Cart</a></li>
+            <li><a href="#">My Account</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="footer-title">Categories</h5>
+          <ul>
+            <li><a href="#">Computer & Accessories</a></li>
+            <li><a href="#">Mobile & Gadgets</a></li>
+            <li><a href="#">Electronics</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-top">
+        <div>
+          <h5 class="footer-title">Accepted Payments</h5>
+          <img src="http://www.mnmtuae.com/storage/general/footer-payments-1.png" alt="">
+        </div>
+
+        <div>
+
+        </div>
+      </div>
+
+      <div class="bottom-bar">
+        <p>© 2025 MNMT. All Rights Reserved.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script>
+    // Hero slider
+    new Swiper('.hero', {
+      loop: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      speed: 800,
+      effect: 'fade',
+      fadeEffect: { crossFade: true },
+    });
+
+    // Category slider with navigation buttons
+    new Swiper('.category-slider', {
+      slidesPerView: 6,
+      spaceBetween: 20,
+      breakpoints: {
+        0: { slidesPerView: 1.2 },
+        768: { slidesPerView: 4 },
+        1024: { slidesPerView: 6 }
+      },
+      navigation: {
+        nextEl: '.category-slider .swiper-button-next',
+        prevEl: '.category-slider .swiper-button-prev',
+      },
+    });
+
+    // Products slider
+    new Swiper('.product-slider', {
+      slidesPerView: 4,
+      spaceBetween: 25,
+      breakpoints: {
+        0: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 4 }
+      },
+      navigation: {
+        nextEl: '.product-slider .swiper-button-next',
+        prevEl: '.product-slider .swiper-button-prev',
+      },
+    });
+
+    // Brands slider
+    new Swiper('.brand-slider', {
+      slidesPerView: 5,
+      loop: true,
+      autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+      },
+      breakpoints: {
+        0: { slidesPerView: 2 },
+        768: { slidesPerView: 4 },
+        1024: { slidesPerView: 5 }
+      }
+    });
+  </script>
+  <script>
+    // ===== DEAL OF THE DAY TIMER =====
+
+    // Set deal end time (example: today + 6 hours)
+    const dealEndTime = new Date();
+    dealEndTime.setHours(dealEndTime.getHours() + 6);
+
+    function updateDealTimer() {
+      const now = new Date().getTime();
+      const distance = dealEndTime - now;
+
+      if (distance < 0) {
+        document.getElementById("dd-hours").innerText = "00";
+        document.getElementById("dd-minutes").innerText = "00";
+        document.getElementById("dd-seconds").innerText = "00";
+        return;
+      }
+
+      const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((distance / (1000 * 60)) % 60);
+      const seconds = Math.floor((distance / 1000) % 60);
+
+      document.getElementById("dd-hours").innerText =
+        hours.toString().padStart(2, "0");
+      document.getElementById("dd-minutes").innerText =
+        minutes.toString().padStart(2, "0");
+      document.getElementById("dd-seconds").innerText =
+        seconds.toString().padStart(2, "0");
+    }
+
+    updateDealTimer();
+    setInterval(updateDealTimer, 1000);
+  </script>
+
+
+
+
+
+ <script>
+    const mobileMenu = document.getElementById('mobile-menu-panel');
+    const overlay = document.getElementById('overlay');
+    const menuBtn = document.getElementById('menu-btn');
+
+    menuBtn.addEventListener('click', () => {
+      if (mobileMenu.classList.contains('open')) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+
+    function openMenu() {
+      mobileMenu.classList.add('open');
+      overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      mobileMenu.setAttribute('aria-hidden', 'false');
+      overlay.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeMenu() {
+      mobileMenu.classList.remove('open');
+      overlay.classList.remove('active');
+      document.body.style.overflow = '';
+      mobileMenu.setAttribute('aria-hidden', 'true');
+      overlay.setAttribute('aria-hidden', 'true');
+    }
+
+    overlay.addEventListener('click', closeMenu);
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+        closeMenu();
+      }
+    });
+  </script>
+</body>
+
+</html>
